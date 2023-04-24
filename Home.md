@@ -28,4 +28,4 @@ Ze beginnen allemaal met een foto en daarna leggen ze kort uit wat de app/browse
 
 # Research Frames
 
-Voor research ben ik opzoek gegaan op Pinterest naar voorbeelden voor mijn frames, daar kreeg ik niet echt resultaten waar ik naar opzoek was en ben ik via Google verder gaan zoeken. Zo ben ik op website: ' https://dribbble.com/tags/instagram_app ' gekomen waar ik veel voorbeelden zag en een paar heb uitgekozen om tot mijn uiteindelijke design te komen. Ik ben voornamelijk gefocust op de look en feel van Instagram en de functie van Pinterest (de item tags van een outfit).
+Voor research ben ik opzoek gegaan op Pinterest naar voorbeelden voor mijn frames, daar kreeg ik niet echt resultaten waar ik naar opzoek was en ben ik via Google verder gaan zoeken. Zo ben ik op website: 'https://dribbble.com/tags/instagram_app' gekomen waar ik veel voorbeelden zag en een paar heb uitgekozen om tot mijn uiteindelijke design te komen. Ik ben voornamelijk gefocust op de look en feel van Instagram en de functie van Pinterest (de item tags van een outfit).
