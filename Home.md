@@ -1,6 +1,6 @@
 Welcome to the Wiki-TEC4 wiki!
 
-#Assignment Week 2
+# Assignment Week 2
 Tijdens de les zijn wij op zoek gegaan naar verschillende populaire repositories in GitHub. Aan de hand van deze repositories hebben wij hun README files gescand om te kijken wat ze er allemaal in hebben gezet en of ze overeenkomen met andere populaire repositories.
 
 Few examples:
@@ -25,3 +25,7 @@ Ze beginnen allemaal met een foto en daarna leggen ze kort uit wat de app/browse
 * Uitleg functies
 * Uitleg hoe code te gebruiken
 * Link naar meer info
+
+# Research Frames
+
+Voor research ben ik opzoek gegaan op Pinterest naar voorbeelden voor mijn frames, daar kreeg ik niet echt resultaten waar ik naar opzoek was en ben ik via Google verder gaan zoeken. Zo ben ik op website: ' https://dribbble.com/tags/instagram_app ' gekomen waar ik veel voorbeelden zag en een paar heb uitgekozen om tot mijn uiteindelijke design te komen.
